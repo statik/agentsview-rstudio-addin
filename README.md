@@ -1,5 +1,8 @@
 # agentsviewr — AgentsView status line in RStudio
 
+[![R-CMD-check](https://github.com/statik/agentsview-rstudio-addin/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/statik/agentsview-rstudio-addin/actions/workflows/R-CMD-check.yaml)
+[![tests](https://github.com/statik/agentsview-rstudio-addin/actions/workflows/test.yaml/badge.svg)](https://github.com/statik/agentsview-rstudio-addin/actions/workflows/test.yaml)
+
 An RStudio addin that surfaces the [AgentsView](https://github.com/kenn-io/agentsview)
 CLI status line — your AI coding agent spend for today — inside the RStudio IDE.
 
@@ -86,6 +89,13 @@ session logs into a local SQLite database and never needs an account.
 devtools::test()      # run the test suite
 devtools::check()     # R CMD check
 ```
+
+CI runs on every push and pull request:
+
+- **tests** (`.github/workflows/test.yaml`) — the testthat suite via
+  `testthat::test_local()` on Linux, macOS and Windows.
+- **R-CMD-check** (`.github/workflows/R-CMD-check.yaml`) — full
+  `R CMD check` (which also runs the tests) on Linux.
 
 ## License
 
