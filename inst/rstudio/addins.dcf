@@ -1,0 +1,11 @@
+Name: AgentsView Status
+Description: Show today's AI coding agent spend (agentsview usage statusline)
+    as a live, auto-refreshing panel in the Viewer pane.
+Binding: agentsview_addin
+Interactive: true
+
+Name: AgentsView Status (console)
+Description: Print the agentsview status line (today's agent spend) to the R
+    console once.
+Binding: agentsview_status
+Interactive: false

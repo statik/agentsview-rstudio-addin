@@ -1,0 +1,7 @@
+export(agentsview_addin)
+export(agentsview_status)
+export(agentsview_statusline)
+export(find_agentsview)
+export(parse_statusline)
+importFrom(miniUI, miniPage)
+importFrom(shiny, runGadget)
