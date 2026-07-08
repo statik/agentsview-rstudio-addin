@@ -1,0 +1,22 @@
+Package: agentsviewr
+Title: RStudio Addin for the AgentsView Status Line
+Version: 0.1.0
+Authors@R:
+    person("Elliot", "Murphy", email = "elliot.murphy@posit.co",
+           role = c("aut", "cre"))
+Description: Surfaces the AgentsView command line status line (today's AI
+    coding agent spend, as reported by 'agentsview usage statusline')
+    inside the RStudio IDE. Provides an addin that shows a live,
+    auto-refreshing cost panel in the Viewer pane, plus helpers for
+    invoking and parsing the status line from R. See
+    <https://github.com/kenn-io/agentsview> for the AgentsView CLI.
+License: MIT + file LICENSE
+URL: https://github.com/statik/agentsview-rstudio-addin
+BugReports: https://github.com/statik/agentsview-rstudio-addin/issues
+Encoding: UTF-8
+Imports:
+    miniUI,
+    shiny (>= 1.7.0)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
